@@ -118,84 +118,17 @@ Building AI-powered intake, scheduling, onboarding, and communication systems fo
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Offerly</h3>
-      <p>
-        AI-powered job search platform designed to analyze structured job data and surface actionable insights.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/NestJS-0D1117?style=flat-square&logo=nestjs&logoColor=E0234E" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" />
-        <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" />
-      </p>
-      <ul>
-        <li>Full-stack architecture with React, NestJS, and PostgreSQL</li>
-        <li>RESTful API design with relational data models</li>
-        <li>Third-party API scoring integration</li>
-        <li>Structured insights for job-search decision making</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Mini CRM Task Manager</h3>
-      <p>
-        CRM dashboard with task workflows, protected routes, GitHub OAuth, and database-backed task tracking.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" />
-        <img src="https://img.shields.io/badge/Prisma-0D1117?style=flat-square&logo=prisma&logoColor=white" />
-      </p>
-      <ul>
-        <li>CRUD workflows for task and CRM management</li>
-        <li>Role-based authentication with GitHub OAuth</li>
-        <li>Session management and protected user flows</li>
-        <li>PostgreSQL database access through Prisma ORM</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Full-Stack Commerce Platform</h3>
-      <p>
-        E-commerce platform with authentication, product catalog, cart, orders, and payment service modules.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" />
-        <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
-        <img src="https://img.shields.io/badge/Django-0D1117?style=flat-square&logo=django&logoColor=092E20" />
-      </p>
-      <ul>
-        <li>Python/Django REST API architecture</li>
-        <li>Product, cart, order, and payment service modules</li>
-        <li>Next.js frontend with global state management</li>
-        <li>Protected routes and real-time order workflows</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Data Automation Toolkit</h3>
-      <p>
-        Python-based automation tools for cleaning, validating, and standardizing large operational datasets.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
-        <img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQL-0D1117?style=flat-square" />
-        <img src="https://img.shields.io/badge/Excel-0D1117?style=flat-square&logo=microsoftexcel&logoColor=217346" />
-      </p>
-      <ul>
-        <li>Processed and cleaned 100K+ daily records</li>
-        <li>Reduced manual processing time through automation</li>
-        <li>Built validation workflows for large datasets</li>
-        <li>Standardized address records using Python and regex</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+| Project | What to explore | Source |
+| --- | --- | --- |
+| Offerly | Job-application tracking, candidate profiles and resume workflows | [Frontend](https://github.com/Lenin-Miranda/OfferlyFE) · [Express API](https://github.com/Lenin-Miranda/OfferlyBE) |
+| Offerly Copilot | Tauri/React desktop resume assistant with a NestJS API | [Repository](https://github.com/Lenin-Miranda/offerly-copilot) |
+| Task Manager | GitHub OAuth, task workflows, Next.js and PostgreSQL/Prisma | [Repository](https://github.com/Lenin-Miranda/Task-Manager) |
+| Magnificently Wooden | Next.js storefront and Django commerce API | [Frontend](https://github.com/Lenin-Miranda/Magnificently-WoodenFE) · [Backend](https://github.com/Lenin-Miranda/Magnificently-WoodenBE) |
+| CSV Cleaner | Python/Tkinter tools for CSV, Excel and address cleanup | [Repository](https://github.com/Lenin-Miranda/csv-cleaner) |
+| AI Changelog Generator | GitHub commit selection, streamed generation and history | [Repository](https://github.com/Lenin-Miranda/AI-Changelog-Generator) |
+| Impostor Fútbol Online | Multiplayer rooms, real-time events and round-based gameplay | [Repository](https://github.com/Lenin-Miranda/impostor-online-game) |
+
+Each repository documents its setup, implemented scope and current limitations.
 
 ---
 
@@ -233,4 +166,3 @@ Building AI-powered intake, scheduling, onboarding, and communication systems fo
 <p>
   Email: <a href="mailto:lenin9073@gmail.com">lenin9073@gmail.com</a>
 </p>
-
