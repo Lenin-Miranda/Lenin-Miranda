@@ -26,11 +26,15 @@ When AI suggests a résumé edit, the [PDF renderer](https://github.com/Lenin-Mi
 **[AI Changelog Generator](https://github.com/Lenin-Miranda/AI-Changelog-Generator)** · GitHub release notes<br>
 A [Playwright test](https://github.com/Lenin-Miranda/AI-Changelog-Generator/blob/1d1a331286f33b6ef432a4586ad92b2d9f736594/frontend/e2e/workspace.spec.ts#L43-L81) checks that retrying a failed save doesn’t trigger a second AI request.
 
+<!-- profile-stats:start -->
+
 ## 2026 on GitHub
 
 <picture>
-  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg?v=3">
-  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg?v=3">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg?v=3">
-  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg?v=3" alt="1,382 commits across public and private repositories, 37 public repositories and 258 merged pull requests. Commits by primary repository language include 1,233 in TypeScript, 79 in JavaScript and 46 in Python.">
+  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg?v=4">
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg?v=4">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg?v=4">
+  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg?v=4" alt="1,383 commits across public and private repositories, 37 public repositories and 259 merged pull requests. Commits by primary repository language include 1,233 in TypeScript, 79 in JavaScript and 46 in Python.">
 </picture>
+
+<!-- profile-stats:end -->

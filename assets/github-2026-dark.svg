@@ -1,29 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="908" height="322" viewBox="0 0 908 322" role="img" aria-labelledby="title desc">
 <title id="title">Lenin Miranda · 2026 on GitHub</title>
-<desc id="desc">1,382 commits across public and private repositories, 37 public repositories and 258 merged pull requests. Commits by primary repository language include 1,233 in TypeScript, 79 in JavaScript and 46 in Python.</desc>
+<desc id="desc">1,383 commits across public and private repositories, 37 public repositories and 259 merged pull requests. Commits by primary repository language include 1,233 in TypeScript, 79 in JavaScript and 46 in Python.</desc>
 <defs>
-  <linearGradient id="stroke" x1="0%" x2="100%" y1="0%" y2="0%"><stop stop-color="#5faaff"/><stop offset="1" stop-color="#4be2c1"/></linearGradient>
+  <linearGradient id="stroke"><stop stop-color="#5faaff"/><stop offset="1" stop-color="#4be2c1"/></linearGradient>
   <linearGradient id="area" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#4be2c1" stop-opacity=".24"/><stop offset="1" stop-color="#5faaff" stop-opacity=".025"/></linearGradient>
 </defs>
 <rect x="0.75" y="0.75" width="906.5" height="320.5" rx="16" fill="#10161e" stroke="#303944" stroke-width="1.5"/>
 <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
 <rect x="30" y="24" width="48" height="48" rx="13" fill="#60b2ff" fill-opacity=".12"/>
-<g transform="translate(41 35) scale(1.08)" fill="none" stroke="#60b2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
-<path d="M1 12h5m12 0h5"/><circle cx="12" cy="12" r="5.6"/>
-</g>
-<text x="93" y="48" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="start">1,382</text>
+<g transform="translate(41 35) scale(1.08)" fill="none" stroke="#60b2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M1 12h5m12 0h5"/><circle cx="12" cy="12" r="5.6"/></g>
+<text x="93" y="48" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="start">1,383</text>
 <text x="94" y="71" font-size="16" font-weight="500" fill="#abbacb" text-anchor="start">Total commits</text>
 <rect x="315" y="24" width="48" height="48" rx="13" fill="#45d6ad" fill-opacity=".12"/>
-<g transform="translate(326 35) scale(1.08)" fill="none" stroke="#45d6ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
-<path d="M4 19V5a2.5 2.5 0 0 1 2.5-2.5H20v14H6.5a2.5 2.5 0 0 0 0 5H20v-5M8.6 6.2h6.8"/>
-</g>
+<g transform="translate(326 35) scale(1.08)" fill="none" stroke="#45d6ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 19V5a2.5 2.5 0 0 1 2.5-2.5H20v14H6.5a2.5 2.5 0 0 0 0 5H20v-5M8.6 6.2h6.8"/></g>
 <text x="378" y="48" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="start">37</text>
 <text x="379" y="71" font-size="16" font-weight="500" fill="#abbacb" text-anchor="start">Public repositories</text>
 <rect x="605" y="24" width="48" height="48" rx="13" fill="#bb9aff" fill-opacity=".12"/>
-<g transform="translate(616 35) scale(1.08)" fill="none" stroke="#bb9aff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
-<circle cx="6" cy="4" r="2.6"/><circle cx="6" cy="20" r="2.6"/><circle cx="19" cy="13" r="2.6"/><path d="M6 6.6v10.8M6 6.6C6 10 10 13 16.4 13"/>
-</g>
-<text x="668" y="48" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="start">258</text>
+<g transform="translate(616 35) scale(1.08)" fill="none" stroke="#bb9aff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><circle cx="6" cy="4" r="2.6"/><circle cx="6" cy="20" r="2.6"/><circle cx="19" cy="13" r="2.6"/><path d="M6 6.6v10.8M6 6.6C6 10 10 13 16.4 13"/></g>
+<text x="668" y="48" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="start">259</text>
 <text x="669" y="71" font-size="16" font-weight="500" fill="#abbacb" text-anchor="start">Merged pull requests</text>
 <path d="M284 23 L284 73" stroke="#2a3542" fill="none"/>
 <path d="M575 23 L575 73" stroke="#2a3542" fill="none"/>
@@ -40,8 +34,8 @@
 <text x="58" y="188" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">1,200</text>
 <path d="M68 154 L437 154" stroke="#2f3b49" fill="none" stroke-dasharray="3 5"/>
 <text x="58" y="158.5" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">1,600</text>
-<path d="M68 270.97 L101.55 267.5 L135.09 264.04 L168.64 256.73 L202.18 249.21 L235.73 241.1 L269.27 238.3 L302.82 218.75 L336.36 204.74 L369.91 193.75 L403.45 180.03 L437 170.08 L437 272 Z" fill="url(#area)"/>
-<path d="M68 270.97 L101.55 267.5 L135.09 264.04 L168.64 256.73 L202.18 249.21 L235.73 241.1 L269.27 238.3 L302.82 218.75 L336.36 204.74 L369.91 193.75 L403.45 180.03 L437 170.08" stroke="url(#stroke)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M68 270.97 L101.55 267.5 L135.09 264.04 L168.64 256.73 L202.18 249.21 L235.73 241.1 L269.27 238.3 L302.82 218.75 L336.36 204.74 L369.91 193.75 L403.45 180.03 L437 170 L437 272 L68 272 Z" fill="url(#area)"/>
+<path d="M68 270.97 L101.55 267.5 L135.09 264.04 L168.64 256.73 L202.18 249.21 L235.73 241.1 L269.27 238.3 L302.82 218.75 L336.36 204.74 L369.91 193.75 L403.45 180.03 L437 170" stroke="url(#stroke)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <circle cx="68" cy="270.97" r="3.5" fill="#5faaff" stroke="#10161e" stroke-width="1.2"/>
 <circle cx="101.55" cy="267.5" r="3.5" fill="#5faaff" stroke="#10161e" stroke-width="1.2"/>
 <circle cx="135.09" cy="264.04" r="3.5" fill="#5faaff" stroke="#10161e" stroke-width="1.2"/>
@@ -53,8 +47,8 @@
 <circle cx="336.36" cy="204.74" r="3.5" fill="#4be2c1" stroke="#10161e" stroke-width="1.2"/>
 <circle cx="369.91" cy="193.75" r="3.5" fill="#4be2c1" stroke="#10161e" stroke-width="1.2"/>
 <circle cx="403.45" cy="180.03" r="3.5" fill="#4be2c1" stroke="#10161e" stroke-width="1.2"/>
-<circle cx="437" cy="170.08" r="9" fill="#4be2c1" opacity=".15"/>
-<circle cx="437" cy="170.08" r="4.6" fill="#4be2c1" stroke="#10161e" stroke-width="1.8"/>
+<circle cx="437" cy="170" r="9" fill="#4be2c1" opacity=".15"/>
+<circle cx="437" cy="170" r="4.6" fill="#4be2c1" stroke="#10161e" stroke-width="1.8"/>
 <text x="68" y="297" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Jan</text>
 <text x="135.09" y="297" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Mar</text>
 <text x="202.18" y="297" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">May</text>
@@ -62,27 +56,27 @@
 <text x="336.36" y="297" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Sep</text>
 <text x="437" y="297" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Dec</text>
 <text x="494" y="130" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Commits by repository language</text>
-<path d="M572.73 156 A66 66 0 1 1 530.07 171.03" fill="none" stroke="#5faaff" stroke-width="17"/>
-<path d="M531.2 170.12 A66 66 0 0 1 550.66 159.55" fill="none" stroke="#f7d768" stroke-width="17"/>
-<path d="M552.04 159.09 A66 66 0 0 1 564.09 156.48" fill="none" stroke="#4be2c1" stroke-width="17"/>
-<path d="M565.53 156.32 A66 66 0 0 1 567.98 156.12" fill="none" stroke="#bd99ff" stroke-width="17"/>
-<path d="M569.43 156.05 A66 66 0 0 1 571.27 156" fill="none" stroke="#6b788c" stroke-width="17"/>
-<text x="572" y="224" font-size="30" font-weight="700" fill="#f0f6fc" text-anchor="middle">89%</text>
-<text x="572" y="245" font-size="13.5" font-weight="500" fill="#abbacb" text-anchor="middle">TypeScript</text>
+<path d="M572.73 156 A66 66 0 1 1 529.86 171.2" fill="none" stroke="#5faaff" stroke-width="17"/>
 <circle cx="674" cy="163" r="5" fill="#5faaff"/>
 <text x="689" y="168" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">TypeScript</text>
 <text x="880" y="168" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">1,233</text>
+<path d="M530.99 170.29 A66 66 0 0 1 550.39 159.64" fill="none" stroke="#f7d768" stroke-width="17"/>
 <circle cx="674" cy="192.2" r="5" fill="#f7d768"/>
 <text x="689" y="197.2" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">JavaScript</text>
 <text x="880" y="197.2" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">79</text>
+<path d="M551.77 159.18 A66 66 0 0 1 563.8 156.51" fill="none" stroke="#4be2c1" stroke-width="17"/>
 <circle cx="674" cy="221.4" r="5" fill="#4be2c1"/>
 <text x="689" y="226.4" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">Python</text>
 <text x="880" y="226.4" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">46</text>
+<path d="M565 156.37 A66 66 0 0 1 567.92 156.13" fill="none" stroke="#bd99ff" stroke-width="17"/>
 <circle cx="674" cy="250.6" r="5" fill="#bd99ff"/>
 <text x="689" y="255.6" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">Other</text>
 <text x="880" y="255.6" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">13</text>
+<path d="M568.85 156.08 A66 66 0 0 1 571.55 156" fill="none" stroke="#6b788c" stroke-width="17"/>
 <circle cx="674" cy="279.8" r="5" fill="#6b788c"/>
 <text x="689" y="284.8" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">Unclassified</text>
-<text x="880" y="284.8" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">11</text>
+<text x="880" y="284.8" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">12</text>
+<text x="572" y="224" font-size="30" font-weight="700" fill="#f0f6fc" text-anchor="middle">89%</text>
+<text x="572" y="245" font-size="13.5" font-weight="500" fill="#abbacb" text-anchor="middle">TypeScript</text>
 </g>
 </svg>
