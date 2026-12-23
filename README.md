@@ -3,9 +3,13 @@
 **Full-Stack Software Engineer** · Las Vegas, NV<br>
 [Portfolio](https://www.leninmiranda.com) · [LinkedIn](https://www.linkedin.com/in/lenin-miranda-0b74b4288/) · [Email](mailto:lenin9073@gmail.com) · English & Spanish
 
-I build **AI voice systems** for law firms. I work on the React dashboard where teams schedule follow-ups and the NestJS services that handle calls.
+At **Lawgical**, I build **AI voice systems** for law firms, from the React dashboard to the NestJS services that handle calls. I also automated onboarding for **50+ client accounts**.
 
 *“Can I speak to a person?”* My Twilio integration gives staff a quick summary before they join the call. If nobody answers, the AI assistant picks up where it left off.
+
+*“When should we call back?”* My scheduler lets teams set how often to follow up. I connected ElevenLabs to Lawmatics so each call’s outcome goes straight into the CRM.
+
+*“How did our clients first reach us?”* I built a dashboard that traces signed cases back to the first interaction and shows where callers drop off during intake.
 
 In my previous role in print production, I wrote Python tools that processed **100,000+ records a day** and cut manual prep time by **70%**.
 
@@ -21,3 +25,8 @@ When AI suggests a résumé edit, the [PDF renderer](https://github.com/Lenin-Mi
 
 **[AI Changelog Generator](https://github.com/Lenin-Miranda/AI-Changelog-Generator)** · GitHub release notes<br>
 A [Playwright test](https://github.com/Lenin-Miranda/AI-Changelog-Generator/blob/1d1a331286f33b6ef432a4586ad92b2d9f736594/frontend/e2e/workspace.spec.ts#L43-L81) checks that retrying a failed save doesn’t trigger a second AI request.
+
+## 2026 on GitHub
+
+**380+** commits · **37** public repositories · **11** merged pull requests<br>
+<sub>Public activity through December 23, 2026</sub>
