@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="532" viewBox="0 0 420 532" role="img" aria-labelledby="title desc">
-<title id="title">Lenin Miranda · Public GitHub activity through December 23, 2026</title>
-<desc id="desc">381 commits across 37 public repositories and 11 merged pull requests. Cumulative monthly commits: 14, 61, 108, 161, 205, 297, 299, 324, 379, 379, 379, 381. Commits by repository primary language: TypeScript 250, JavaScript 75, Python 36, C# 7, HTML 3, CSS 1, unclassified 9.</desc>
+<title id="title">Lenin Miranda · GitHub activity through December 23, 2026</title>
+<desc id="desc">381 commits across 37 public repositories. 258 of my pull requests were merged across public and private repositories. Cumulative public commits by month: 14, 61, 108, 161, 205, 297, 299, 324, 379, 379, 379, 381. Public commits by repository primary language: TypeScript 250, JavaScript 75, Python 36, C# 7, HTML 3, CSS 1, unclassified 9.</desc>
 <defs>
   <linearGradient id="stroke" x1="0%" x2="100%" y1="0%" y2="0%"><stop stop-color="#2075eb"/><stop offset="1" stop-color="#00a78b"/></linearGradient>
   <linearGradient id="area" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#00a78b" stop-opacity=".18"/><stop offset="1" stop-color="#2075eb" stop-opacity=".025"/></linearGradient>
@@ -11,17 +11,17 @@
 <path d="M1 12h5m12 0h5"/><circle cx="12" cy="12" r="5.6"/>
 </g>
 <text x="56.5" y="51" font-size="32" font-weight="700" fill="#152132" text-anchor="start">381</text>
-<text x="70" y="76" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="middle">Commits</text>
+<text x="70" y="76" font-size="14.6" font-weight="500" fill="#485b71" text-anchor="middle">Public commits</text>
 <g transform="translate(176 29) scale(0.9)" fill="none" stroke="#087c63" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
 <path d="M4 19V5a2.5 2.5 0 0 1 2.5-2.5H20v14H6.5a2.5 2.5 0 0 0 0 5H20v-5M8.6 6.2h6.8"/>
 </g>
 <text x="206" y="51" font-size="32" font-weight="700" fill="#152132" text-anchor="start">37</text>
-<text x="210" y="76" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="middle">Public repos</text>
-<g transform="translate(316 29) scale(0.9)" fill="none" stroke="#7847c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+<text x="210" y="76" font-size="14.6" font-weight="500" fill="#485b71" text-anchor="middle">Public repos</text>
+<g transform="translate(306.5 29) scale(0.9)" fill="none" stroke="#7847c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
 <circle cx="6" cy="4" r="2.6"/><circle cx="6" cy="20" r="2.6"/><circle cx="19" cy="13" r="2.6"/><path d="M6 6.6v10.8M6 6.6C6 10 10 13 16.4 13"/>
 </g>
-<text x="346" y="51" font-size="32" font-weight="700" fill="#152132" text-anchor="start">11</text>
-<text x="350" y="76" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="middle">Merged PRs</text>
+<text x="336.5" y="51" font-size="32" font-weight="700" fill="#152132" text-anchor="start">258</text>
+<text x="350" y="76" font-size="14.6" font-weight="500" fill="#485b71" text-anchor="middle">Merged PRs</text>
 <path d="M140 23 L140 73" stroke="#dce3ed" fill="none"/>
 <path d="M280 23 L280 73" stroke="#dce3ed" fill="none"/>
 <path d="M18 98 L402 98" stroke="#dce3ed" fill="none"/>
