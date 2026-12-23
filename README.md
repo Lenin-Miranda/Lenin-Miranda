@@ -29,10 +29,8 @@ A [Playwright test](https://github.com/Lenin-Miranda/AI-Changelog-Generator/blob
 ## 2026 on GitHub
 
 <picture>
-  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg?v=2">
-  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg?v=2">
-  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg?v=2" alt="258 of my pull requests were merged across public and private repositories. My public commits across 37 repositories reached 297 in June and 381 in December. By repository language, 250 were in TypeScript, 75 in JavaScript, 36 in Python, 11 in other languages and 9 unclassified.">
+  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg?v=3">
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg?v=3">
+  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg?v=3" alt="1,382 commits across public and private repositories, 37 public repositories and 258 merged pull requests. Commits by primary repository language include 1,233 in TypeScript, 79 in JavaScript and 46 in Python.">
 </picture>
-
-<sub>Dec 23, 2026 · My merged PRs include public and private repositories. Both charts show public commits only.</sub>
