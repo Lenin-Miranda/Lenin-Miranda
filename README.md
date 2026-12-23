@@ -28,5 +28,11 @@ A [Playwright test](https://github.com/Lenin-Miranda/AI-Changelog-Generator/blob
 
 ## 2026 on GitHub
 
-**380+** commits · **37** public repositories · **11** merged pull requests<br>
-<sub>Public activity through December 23, 2026</sub>
+<picture>
+  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg">
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg" alt="381 public commits across 37 repositories and 11 merged pull requests. Commits reached 297 in June and 381 in December. By repository language, 250 were in TypeScript, 75 in JavaScript, 36 in Python, 11 in other languages and 9 unclassified.">
+</picture>
+
+<sub>Public activity as of December 23, 2026 · Commits grouped by each repository’s primary language on GitHub.</sub>

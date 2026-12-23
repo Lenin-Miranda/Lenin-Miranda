@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="908" height="322" viewBox="0 0 908 322" role="img" aria-labelledby="title desc">
+<title id="title">Lenin Miranda · Public GitHub activity through December 23, 2026</title>
+<desc id="desc">381 commits across 37 public repositories and 11 merged pull requests. Cumulative monthly commits: 14, 61, 108, 161, 205, 297, 299, 324, 379, 379, 379, 381. Commits by repository primary language: TypeScript 250, JavaScript 75, Python 36, C# 7, HTML 3, CSS 1, unclassified 9.</desc>
+<defs>
+  <linearGradient id="stroke" x1="0%" x2="100%" y1="0%" y2="0%"><stop stop-color="#2075eb"/><stop offset="1" stop-color="#00a78b"/></linearGradient>
+  <linearGradient id="area" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#00a78b" stop-opacity=".18"/><stop offset="1" stop-color="#2075eb" stop-opacity=".025"/></linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="906.5" height="320.5" rx="16" fill="#ffffff" stroke="#d8e0e8" stroke-width="1.5"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+<rect x="30" y="24" width="48" height="48" rx="13" fill="#0865c9" fill-opacity=".085"/>
+<g transform="translate(41 35) scale(1.08)" fill="none" stroke="#0865c9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+<path d="M1 12h5m12 0h5"/><circle cx="12" cy="12" r="5.6"/>
+</g>
+<text x="93" y="48" font-size="34" font-weight="700" fill="#152132" text-anchor="start">381</text>
+<text x="94" y="71" font-size="16" font-weight="500" fill="#485b71" text-anchor="start">Commits</text>
+<rect x="315" y="24" width="48" height="48" rx="13" fill="#087c63" fill-opacity=".085"/>
+<g transform="translate(326 35) scale(1.08)" fill="none" stroke="#087c63" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+<path d="M4 19V5a2.5 2.5 0 0 1 2.5-2.5H20v14H6.5a2.5 2.5 0 0 0 0 5H20v-5M8.6 6.2h6.8"/>
+</g>
+<text x="378" y="48" font-size="34" font-weight="700" fill="#152132" text-anchor="start">37</text>
+<text x="379" y="71" font-size="16" font-weight="500" fill="#485b71" text-anchor="start">Public repositories</text>
+<rect x="605" y="24" width="48" height="48" rx="13" fill="#7847c7" fill-opacity=".085"/>
+<g transform="translate(616 35) scale(1.08)" fill="none" stroke="#7847c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+<circle cx="6" cy="4" r="2.6"/><circle cx="6" cy="20" r="2.6"/><circle cx="19" cy="13" r="2.6"/><path d="M6 6.6v10.8M6 6.6C6 10 10 13 16.4 13"/>
+</g>
+<text x="668" y="48" font-size="34" font-weight="700" fill="#152132" text-anchor="start">11</text>
+<text x="669" y="71" font-size="16" font-weight="500" fill="#485b71" text-anchor="start">Merged pull requests</text>
+<path d="M284 23 L284 73" stroke="#dce3ed" fill="none"/>
+<path d="M575 23 L575 73" stroke="#dce3ed" fill="none"/>
+<path d="M25 96 L883 96" stroke="#dce3ed" fill="none"/>
+<path d="M469 118 L469 300" stroke="#dce3ed" fill="none"/>
+<text x="27" y="130" font-size="18" font-weight="600" fill="#152132" text-anchor="start">Cumulative commits</text>
+<path d="M62 272 L437 272" stroke="#d5e0eb" fill="none"/>
+<text x="52" y="276.5" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="end">0</text>
+<path d="M62 242.5 L437 242.5" stroke="#d5e0eb" fill="none" stroke-dasharray="3 5"/>
+<text x="52" y="247" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="end">100</text>
+<path d="M62 213 L437 213" stroke="#d5e0eb" fill="none" stroke-dasharray="3 5"/>
+<text x="52" y="217.5" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="end">200</text>
+<path d="M62 183.5 L437 183.5" stroke="#d5e0eb" fill="none" stroke-dasharray="3 5"/>
+<text x="52" y="188" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="end">300</text>
+<path d="M62 154 L437 154" stroke="#d5e0eb" fill="none" stroke-dasharray="3 5"/>
+<text x="52" y="158.5" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="end">400</text>
+<path d="M62 272 L64.11 272 L65.16 271.12 L69.37 271.12 L70.43 270.82 L71.48 270.23 L72.53 269.94 L73.59 269.94 L74.64 269.64 L75.69 269.05 L87.28 269.05 L88.33 268.75 L89.39 268.46 L90.44 268.17 L91.49 268.17 L92.55 267.87 L96.76 267.87 L97.81 267.57 L98.87 267.57 L99.92 266.69 L105.19 266.69 L106.24 266.39 L107.29 266.1 L108.35 264.92 L109.4 263.74 L110.46 263.44 L111.51 262.86 L112.56 261.68 L113.62 254.59 L120.99 254.59 L122.04 254 L125.2 254 L126.26 252.82 L127.31 252.82 L128.36 252.24 L129.42 251.35 L130.47 250.47 L135.74 250.47 L136.79 250.17 L137.84 249.58 L138.9 248.99 L139.95 247.81 L141 247.81 L142.06 247.51 L143.11 246.63 L144.16 246.34 L145.22 245.75 L146.27 244.86 L147.32 244.56 L148.38 243.97 L149.43 243.97 L150.48 243.38 L151.54 243.38 L152.59 241.91 L153.64 241.91 L154.7 240.14 L155.75 240.14 L156.8 238.67 L157.86 235.42 L159.96 235.42 L161.02 234.24 L162.07 234.24 L163.12 231.29 L164.18 230.7 L165.23 229.81 L166.28 229.81 L167.34 229.52 L175.76 229.52 L176.82 228.34 L177.87 228.34 L178.92 227.45 L179.98 227.45 L181.03 226.87 L182.08 226.57 L183.14 226.28 L184.19 225.39 L185.24 225.09 L186.3 224.5 L193.67 224.5 L194.72 224.21 L195.78 223.92 L198.94 223.92 L199.99 223.32 L201.04 223.32 L202.1 222.15 L205.26 222.15 L206.31 220.67 L207.37 219.78 L208.42 219.78 L209.47 217.43 L210.53 217.43 L211.58 216.25 L212.63 215.95 L213.69 215.95 L214.74 215.66 L215.79 212.41 L216.85 211.82 L217.9 211.53 L220.01 211.53 L221.06 210.34 L222.11 207.99 L223.17 207.69 L224.22 204.44 L225.27 203.56 L226.33 202.38 L227.38 201.2 L228.43 201.2 L229.49 200.61 L230.54 198.84 L231.59 197.96 L232.65 197.66 L233.7 197.66 L234.75 196.48 L235.81 195.3 L236.86 193.82 L237.91 193.82 L238.97 193.24 L240.02 192.35 L241.07 192.35 L242.13 192.06 L243.18 192.06 L244.23 191.17 L245.29 189.69 L246.34 187.04 L247.39 187.04 L248.45 184.38 L260.03 184.38 L261.09 184.09 L268.46 184.09 L269.51 183.79 L287.42 183.79 L288.47 181.73 L289.53 180.55 L290.58 180.25 L292.69 180.25 L293.74 178.49 L311.65 178.49 L312.7 176.42 L322.18 176.42 L323.24 175.53 L340.09 175.53 L341.14 174.65 L342.2 174.06 L343.25 160.49 L344.3 160.19 L435.95 160.19 L437 159.61 L437 272 Z" fill="url(#area)"/>
+<path d="M62 272 L64.11 272 L65.16 271.12 L69.37 271.12 L70.43 270.82 L71.48 270.23 L72.53 269.94 L73.59 269.94 L74.64 269.64 L75.69 269.05 L87.28 269.05 L88.33 268.75 L89.39 268.46 L90.44 268.17 L91.49 268.17 L92.55 267.87 L96.76 267.87 L97.81 267.57 L98.87 267.57 L99.92 266.69 L105.19 266.69 L106.24 266.39 L107.29 266.1 L108.35 264.92 L109.4 263.74 L110.46 263.44 L111.51 262.86 L112.56 261.68 L113.62 254.59 L120.99 254.59 L122.04 254 L125.2 254 L126.26 252.82 L127.31 252.82 L128.36 252.24 L129.42 251.35 L130.47 250.47 L135.74 250.47 L136.79 250.17 L137.84 249.58 L138.9 248.99 L139.95 247.81 L141 247.81 L142.06 247.51 L143.11 246.63 L144.16 246.34 L145.22 245.75 L146.27 244.86 L147.32 244.56 L148.38 243.97 L149.43 243.97 L150.48 243.38 L151.54 243.38 L152.59 241.91 L153.64 241.91 L154.7 240.14 L155.75 240.14 L156.8 238.67 L157.86 235.42 L159.96 235.42 L161.02 234.24 L162.07 234.24 L163.12 231.29 L164.18 230.7 L165.23 229.81 L166.28 229.81 L167.34 229.52 L175.76 229.52 L176.82 228.34 L177.87 228.34 L178.92 227.45 L179.98 227.45 L181.03 226.87 L182.08 226.57 L183.14 226.28 L184.19 225.39 L185.24 225.09 L186.3 224.5 L193.67 224.5 L194.72 224.21 L195.78 223.92 L198.94 223.92 L199.99 223.32 L201.04 223.32 L202.1 222.15 L205.26 222.15 L206.31 220.67 L207.37 219.78 L208.42 219.78 L209.47 217.43 L210.53 217.43 L211.58 216.25 L212.63 215.95 L213.69 215.95 L214.74 215.66 L215.79 212.41 L216.85 211.82 L217.9 211.53 L220.01 211.53 L221.06 210.34 L222.11 207.99 L223.17 207.69 L224.22 204.44 L225.27 203.56 L226.33 202.38 L227.38 201.2 L228.43 201.2 L229.49 200.61 L230.54 198.84 L231.59 197.96 L232.65 197.66 L233.7 197.66 L234.75 196.48 L235.81 195.3 L236.86 193.82 L237.91 193.82 L238.97 193.24 L240.02 192.35 L241.07 192.35 L242.13 192.06 L243.18 192.06 L244.23 191.17 L245.29 189.69 L246.34 187.04 L247.39 187.04 L248.45 184.38 L260.03 184.38 L261.09 184.09 L268.46 184.09 L269.51 183.79 L287.42 183.79 L288.47 181.73 L289.53 180.55 L290.58 180.25 L292.69 180.25 L293.74 178.49 L311.65 178.49 L312.7 176.42 L322.18 176.42 L323.24 175.53 L340.09 175.53 L341.14 174.65 L342.2 174.06 L343.25 160.49 L344.3 160.19 L435.95 160.19 L437 159.61" stroke="url(#stroke)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="437" cy="159.61" r="9" fill="#00a78b" opacity=".15"/>
+<circle cx="437" cy="159.61" r="4.6" fill="#00a78b" stroke="#ffffff" stroke-width="1.8"/>
+<text x="62" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">Jan</text>
+<text x="124.15" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">Mar</text>
+<text x="188.4" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">May</text>
+<text x="252.66" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">Jul</text>
+<text x="317.97" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">Sep</text>
+<text x="382.22" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">Nov</text>
+<text x="437" y="297" font-size="13.5" font-weight="400" fill="#576b81" text-anchor="middle">Dec</text>
+<text x="494" y="130" font-size="18" font-weight="600" fill="#152132" text-anchor="start">Commits by repository language</text>
+<path d="M573.48 156.02 A66 66 0 1 1 517.98 259.92" fill="none" stroke="#2075eb" stroke-width="17"/>
+<path d="M516.33 257.45 A66 66 0 0 1 518.47 183.4" fill="none" stroke="#e4ac17" stroke-width="17"/>
+<path d="M520.26 181.03 A66 66 0 0 1 549.22 160.05" fill="none" stroke="#00a78b" stroke-width="17"/>
+<path d="M552.03 159.09 A66 66 0 0 1 560.77 156.96" fill="none" stroke="#9268d8" stroke-width="17"/>
+<path d="M563.71 156.52 A66 66 0 0 1 570.52 156.02" fill="none" stroke="#8594a9" stroke-width="17"/>
+<text x="572" y="224" font-size="30" font-weight="700" fill="#152132" text-anchor="middle">66%</text>
+<text x="572" y="245" font-size="13.5" font-weight="500" fill="#485b71" text-anchor="middle">TypeScript</text>
+<circle cx="674" cy="163" r="5" fill="#2075eb"/>
+<text x="689" y="168" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="start">TypeScript</text>
+<text x="880" y="168" font-size="16" font-weight="600" fill="#152132" text-anchor="end">250</text>
+<circle cx="674" cy="192.2" r="5" fill="#e4ac17"/>
+<text x="689" y="197.2" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="start">JavaScript</text>
+<text x="880" y="197.2" font-size="16" font-weight="600" fill="#152132" text-anchor="end">75</text>
+<circle cx="674" cy="221.4" r="5" fill="#00a78b"/>
+<text x="689" y="226.4" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="start">Python</text>
+<text x="880" y="226.4" font-size="16" font-weight="600" fill="#152132" text-anchor="end">36</text>
+<circle cx="674" cy="250.6" r="5" fill="#9268d8"/>
+<text x="689" y="255.6" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="start">Other</text>
+<text x="880" y="255.6" font-size="16" font-weight="600" fill="#152132" text-anchor="end">11</text>
+<circle cx="674" cy="279.8" r="5" fill="#8594a9"/>
+<text x="689" y="284.8" font-size="15.5" font-weight="500" fill="#485b71" text-anchor="start">Unclassified</text>
+<text x="880" y="284.8" font-size="16" font-weight="600" fill="#152132" text-anchor="end">9</text>
+</g>
+</svg>
