@@ -3,13 +3,7 @@
 **Full-Stack Software Engineer** · Las Vegas, NV<br>
 [Portfolio](https://www.leninmiranda.com) · [LinkedIn](https://www.linkedin.com/in/lenin-miranda-0b74b4288/) · [Email](mailto:lenin9073@gmail.com) · English & Spanish
 
-At **Lawgical**, I build **AI voice systems** for law firms, from the React dashboard to the NestJS services that handle calls. I also automated onboarding for **50+ client accounts**.
-
-*“Can I speak to a person?”* My Twilio integration gives staff a quick summary before they join the call. If nobody answers, the AI assistant picks up where it left off.
-
-*“When should we call back?”* My scheduler lets teams set how often to follow up. I connected ElevenLabs to Lawmatics so each call’s outcome goes straight into the CRM.
-
-*“How did our clients first reach us?”* I built a dashboard that traces signed cases back to the first interaction and shows where callers drop off during intake.
+I’m a software engineer at **Lawgical**. I enjoy building reliable APIs and automating repetitive work.
 
 In my previous role in print production, I wrote Python tools that processed **100,000+ records a day** and cut manual prep time by **70%**.
 
