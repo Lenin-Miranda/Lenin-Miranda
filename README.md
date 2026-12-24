@@ -3,7 +3,9 @@
 **Full-Stack Software Engineer** · Las Vegas, NV<br>
 [Portfolio](https://www.leninmiranda.com) · [LinkedIn](https://www.linkedin.com/in/lenin-miranda-0b74b4288/) · [Email](mailto:lenin9073@gmail.com) · English & Spanish
 
-I’m a software engineer at **Lawgical**. I enjoy building reliable APIs and automating repetitive work.
+I’m a software engineer at **Lawgical**.
+
+Across my career and personal projects, I’ve built **REST APIs**, integrated third-party services, and developed web interfaces that update in real time. I also write **end-to-end tests** to catch problems that only show up when people use the whole application.
 
 In my previous role in print production, I wrote Python tools that processed **100,000+ records a day** and cut manual prep time by **70%**.
 
