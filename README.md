@@ -27,10 +27,10 @@ A [Playwright test](https://github.com/Lenin-Miranda/AI-Changelog-Generator/blob
 ## 2026 on GitHub
 
 <picture>
-  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg?v=7">
-  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg?v=7">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg?v=7">
-  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg?v=7" alt="1,401 commits across public and private repositories, 37 public repositories and 263 merged pull requests. Commits by primary repository language include 1,249 in TypeScript, 92 in JavaScript and 46 in Python.">
+  <source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-dark.svg?v=8">
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-mobile-light.svg?v=8">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-dark.svg?v=8">
+  <img width="100%" src="https://raw.githubusercontent.com/Lenin-Miranda/Lenin-Miranda/main/assets/github-2026-light.svg?v=8" alt="1,419 commits across public and private repositories, 37 public repositories and 271 merged pull requests. Commits by primary repository language include 1,228 in TypeScript, 92 in JavaScript and 46 in Python.">
 </picture>
 
 <!-- profile-stats:end -->
