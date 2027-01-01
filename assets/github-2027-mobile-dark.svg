@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="532" viewBox="0 0 420 532" role="img" aria-labelledby="title desc">
+<title id="title">Lenin Miranda · 2027 on GitHub</title>
+<desc id="desc">0 commits across public and private repositories, 37 public repositories and 0 merged pull requests.</desc>
+<defs>
+  <linearGradient id="stroke"><stop stop-color="#5faaff"/><stop offset="1" stop-color="#4be2c1"/></linearGradient>
+  <linearGradient id="area" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="#4be2c1" stop-opacity=".24"/><stop offset="1" stop-color="#5faaff" stop-opacity=".025"/></linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="418.5" height="530.5" rx="16" fill="#10161e" stroke="#303944" stroke-width="1.5"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+<g transform="translate(46 29) scale(0.9)" fill="none" stroke="#60b2ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M1 12h5m12 0h5"/><circle cx="12" cy="12" r="5.6"/></g>
+<text x="76" y="51" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">0</text>
+<text x="70" y="76" font-size="14.6" font-weight="500" fill="#abbacb" text-anchor="middle">Total commits</text>
+<g transform="translate(177 29) scale(0.9)" fill="none" stroke="#45d6ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 19V5a2.5 2.5 0 0 1 2.5-2.5H20v14H6.5a2.5 2.5 0 0 0 0 5H20v-5M8.6 6.2h6.8"/></g>
+<text x="207" y="51" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">37</text>
+<text x="210" y="76" font-size="14.6" font-weight="500" fill="#abbacb" text-anchor="middle">Public repos</text>
+<g transform="translate(326 29) scale(0.9)" fill="none" stroke="#bb9aff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><circle cx="6" cy="4" r="2.6"/><circle cx="6" cy="20" r="2.6"/><circle cx="19" cy="13" r="2.6"/><path d="M6 6.6v10.8M6 6.6C6 10 10 13 16.4 13"/></g>
+<text x="356" y="51" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">0</text>
+<text x="350" y="76" font-size="14.6" font-weight="500" fill="#abbacb" text-anchor="middle">Merged PRs</text>
+<path d="M140 23 L140 73" stroke="#2a3542" fill="none"/>
+<path d="M280 23 L280 73" stroke="#2a3542" fill="none"/>
+<path d="M18 98 L402 98" stroke="#2a3542" fill="none"/>
+<path d="M18 312 L402 312" stroke="#2a3542" fill="none"/>
+<text x="22" y="132" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Cumulative commits</text>
+<path d="M65 269 L389 269" stroke="#2f3b49" fill="none"/>
+<text x="55" y="273.5" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">0</text>
+<path d="M65 241.25 L389 241.25" stroke="#2f3b49" fill="none" stroke-dasharray="3 5"/>
+<text x="55" y="245.75" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">1</text>
+<path d="M65 213.5 L389 213.5" stroke="#2f3b49" fill="none" stroke-dasharray="3 5"/>
+<text x="55" y="218" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">2</text>
+<path d="M65 185.75 L389 185.75" stroke="#2f3b49" fill="none" stroke-dasharray="3 5"/>
+<text x="55" y="190.25" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">3</text>
+<path d="M65 158 L389 158" stroke="#2f3b49" fill="none" stroke-dasharray="3 5"/>
+<text x="55" y="162.5" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="end">4</text>
+<circle cx="65" cy="269" r="9" fill="#4be2c1" opacity=".15"/>
+<circle cx="65" cy="269" r="4.6" fill="#4be2c1" stroke="#10161e" stroke-width="1.8"/>
+<text x="65" y="294" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Jan</text>
+<text x="123.91" y="294" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Mar</text>
+<text x="182.82" y="294" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">May</text>
+<text x="241.73" y="294" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Jul</text>
+<text x="300.64" y="294" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Sep</text>
+<text x="389" y="294" font-size="13.5" font-weight="400" fill="#a2b1c3" text-anchor="middle">Dec</text>
+<text x="22" y="344" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Commits by repository language</text>
+<circle cx="96" cy="436" r="66" fill="none" stroke="#2f3b49" stroke-width="17"/>
+<circle cx="201" cy="377" r="5" fill="#5faaff"/>
+<text x="216" y="382" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">TypeScript</text>
+<text x="392" y="382" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">0</text>
+<circle cx="201" cy="406.2" r="5" fill="#f7d768"/>
+<text x="216" y="411.2" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">JavaScript</text>
+<text x="392" y="411.2" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">0</text>
+<circle cx="201" cy="435.4" r="5" fill="#4be2c1"/>
+<text x="216" y="440.4" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">Python</text>
+<text x="392" y="440.4" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">0</text>
+<circle cx="201" cy="464.6" r="5" fill="#bd99ff"/>
+<text x="216" y="469.6" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">Other</text>
+<text x="392" y="469.6" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">0</text>
+<circle cx="201" cy="493.8" r="5" fill="#6b788c"/>
+<text x="216" y="498.8" font-size="15.5" font-weight="500" fill="#abbacb" text-anchor="start">Unclassified</text>
+<text x="392" y="498.8" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="end">0</text>
+<text x="96" y="438" font-size="30" font-weight="700" fill="#f0f6fc" text-anchor="middle">0</text>
+<text x="96" y="459" font-size="13.5" font-weight="500" fill="#abbacb" text-anchor="middle">Commits</text>
+</g>
+</svg>
